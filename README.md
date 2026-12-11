@@ -2,7 +2,7 @@
 
 App de finanças pessoais desenvolvido por [Cristiano Coelho](https://github.com/cristianocoelhodemelo-web), desenvolvedor web em Maringá — PR.
 
-🌐 **App no ar:** [insight-spend-safe.lovable.app](https://insight-spend-safe.lovable.app)
+🌐 **App no ar:** [finwise-cristiano.pages.dev](https://finwise-cristiano.pages.dev)
 
 ## O que o FinWise faz
 
